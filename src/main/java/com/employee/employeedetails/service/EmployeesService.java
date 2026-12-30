@@ -9,4 +9,10 @@ public interface EmployeesService {
     List<Employee> getAllEmployees();
 
     Employee addEmployee(Employee employee);
+
+    Employee updateEmployee(Long empId, Employee employee);
+
+    Employee getEmployeeById(Long empId);
+
+    void deleteEmployeeById(Long empId);
 }
